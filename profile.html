@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venu | Portfolio</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:Arial,Helvetica,sans-serif;
+      background:#0b1120;
+      color:#e5e7eb;
+      overflow:hidden;
+    }
+
+    /* NAVBAR */
+    nav{
+      position:fixed;
+      top:0;
+      width:100%;
+      background:#020617;
+      padding:15px;
+      text-align:center;
+      z-index:1000;
+    }
+    nav a{
+      color:#94a3b8;
+      margin:0 14px;
+      text-decoration:none;
+      font-weight:bold;
+      cursor:pointer;
+    }
+    nav a:hover{color:#38bdf8}
+
+    /* SLIDES */
+    .slide{
+      height:100vh;
+      width:100vw;
+      display:none;
+      padding:110px 20px 40px;
+    }
+    .slide.active{display:block}
+
+    h1,h2{color:#38bdf8;margin-bottom:20px}
+
+    .card{
+      max-width:900px;
+      margin:auto;
+      background:#020617;
+      padding:30px;
+      border-radius:16px;
+      box-shadow:0 15px 35px rgba(0,0,0,0.6);
+    }
+
+    /* HOME */
+    .home{text-align:center}
+    .home img{
+  width:180px;
+  height:180px;
+  border-radius:0;
+  border:4px solid #38bdf8;
+  margin-top:20px;
+}
+
+
+    /* BOX GRID */
+    .box-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+    .box{
+      background:#020617;
+      border:1px solid #1e293b;
+      border-radius:14px;
+      padding:20px;
+      transition:transform 0.3s, box-shadow 0.3s;
+    }
+    .box:hover{
+      transform:translateY(-5px);
+      box-shadow:0 10px 25px rgba(56,189,248,0.25);
+    }
+    .box h3{color:#38bdf8;margin-bottom:10px}
+
+    ul{margin-left:20px;line-height:1.8}
+
+    footer{
+      position:absolute;
+      bottom:10px;
+      width:100%;
+      text-align:center;
+      font-size:14px;
+      color:#64748b;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a onclick="showSlide('home')">Home</a>
+  <a onclick="showSlide('about')">About</a>
+  <a onclick="showSlide('skills')">Skills</a>
+  <a onclick="showSlide('projects')">Projects</a>
+  <a onclick="showSlide('education')">Education</a>
+  <a onclick="showSlide('certificates')">Certificates</a>
+  <a onclick="showSlide('contact')">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="slide active">
+  <div class="card home">
+    <h1>Hello, I'm <span style="color:#fff">Garagaparthi Venu</span></h1>
+    <p style="font-size:1.1rem;color:#d1d5db">Full Stack Developer | Web Designer | Programmer</p>
+    <p style="margin-top:10px;color:#cbd5e1">📞 +91-9676399820 | 📧 venugaragaparthi@gmail.com</p>
+    <img src="profile.jpg" alt="Profile Photo">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="slide">
+  <div class="card">
+    <h2>About Me</h2>
+    <p>I am a passionate and dedicated student who is highly interested in full-stack web development, interactive UI/UX designing, and modern frontend technologies. I love building visually appealing, responsive, and user-friendly websites with clean design and smooth functionality. My technical skills include HTML, CSS, JavaScript, React, MongoDB, and node. I also enjoy problem-solving and exploring new tools, frameworks, and creative design concepts.</p></p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="slide">
+  <div class="card">
+    <h2>Skills</h2>
+    <div class="box-grid">
+      <div class="box"><h3>HTML</h3></div>
+      <div class="box"><h3>CSS</h3></div>
+      <div class="box"><h3>JavaScript</h3></div>
+      <div class="box"><h3>Python</h3></div>
+      <div class="box"><h3>React</h3></div>
+      <div class="box"><h3>Node</h3></div>
+      <div class="box"><h3>MongoDB</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="slide">
+  <div class="card">
+    <h2>Projects</h2>
+    <div class="box-grid">
+      <div class="box"><h3>Portfolio Website</h3><p>Personal portfolio using HTML, CSS & JS.</p></div>
+      <div class="box"><h3>Parking Management System</h3><p>Parking Management System using Frontend, Backend & Database.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="slide">
+  <div class="card">
+    <h2>Education</h2>
+    <div class="box-grid">
+      <div class="box"><h3>B.Tech</h3><p>Sasi Institute Of Technology & Engineering</p><p>2023 – 2027</p></div>
+      <div class="box"><h3>Intermediate</h3><p>Aditya Junior College</p><p>2021 – 2023</p></div>
+      <div class="box"><h3>SSC</h3><p>ZPH school</p><p>2020 – 2021</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="slide">
+  <div class="card">
+    <h2>Certificates</h2>
+    <div class="box-grid">
+      <div class="box"><h3>MERN(Full Stack Development)</h3><p>Purple lane</p></div>
+      <div class="box"><h3>Full Stack Development Using Python</h3><p>Spypro</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="slide">
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Email: venugaragaparthi@gmail.com</p>
+    <p>Phone: +91-9676399820</p>
+    <p>LinkedIn: linkedin.com/in/venu-garagaparthi</p>
+  </div>
+</section>
+
+<footer>© 2025 venugaragaparthi | Portfolio</footer>
+
+<script>
+  function showSlide(id){
+    document.querySelectorAll('.slide').forEach(s=>s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
